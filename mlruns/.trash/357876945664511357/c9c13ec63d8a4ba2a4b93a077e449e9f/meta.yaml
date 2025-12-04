@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/357876945664511357/c9c13ec63d8a4ba2a4b93a077e449e9f/artifacts
+deleted_time: 1762090542671
+end_time: 1761234630391
+entry_point_name: ''
+experiment_id: '357876945664511357'
+lifecycle_stage: deleted
+run_id: c9c13ec63d8a4ba2a4b93a077e449e9f
+run_name: thundering-horse-336
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761234614249
+status: 4
+tags: []
+user_id: Controladoria 03

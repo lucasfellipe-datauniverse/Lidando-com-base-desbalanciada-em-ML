@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/250420011939128095/027be5aea0a04e569ce31e93e3c91a24/artifacts
+end_time: 1762544037368
+entry_point_name: ''
+experiment_id: '250420011939128095'
+lifecycle_stage: active
+run_id: 027be5aea0a04e569ce31e93e3c91a24
+run_name: brawny-bird-62
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762540266905
+status: 4
+tags: []
+user_id: Controladoria 03

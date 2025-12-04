@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/357876945664511357/3371935fd7fe4bb1b271e354dd06f1de/artifacts
+deleted_time: 1762256242674
+end_time: 1762086192496
+entry_point_name: ''
+experiment_id: '357876945664511357'
+lifecycle_stage: deleted
+run_id: 3371935fd7fe4bb1b271e354dd06f1de
+run_name: mysterious-swan-81
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762083917394
+status: 4
+tags: []
+user_id: Controladoria 03

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/250420011939128095/79a2ac4527204a858a4968b222f22d28/artifacts
+end_time: 1762531534340
+entry_point_name: ''
+experiment_id: '250420011939128095'
+lifecycle_stage: active
+run_id: 79a2ac4527204a858a4968b222f22d28
+run_name: incongruous-newt-221
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762530094152
+status: 3
+tags: []
+user_id: Controladoria 03

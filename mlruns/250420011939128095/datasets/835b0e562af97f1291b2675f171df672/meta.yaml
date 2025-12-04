@@ -1,0 +1,23 @@
+digest: 642f7fa2
+name: dataset
+profile: '{"num_rows": 21000, "num_elements": 483000}'
+schema: '{"mlflow_colspec": [{"type": "long", "name": "LIMIT_BAL", "required": true},
+  {"type": "long", "name": "SEX", "required": true}, {"type": "long", "name": "EDUCATION",
+  "required": true}, {"type": "long", "name": "MARRIAGE", "required": true}, {"type":
+  "long", "name": "AGE", "required": true}, {"type": "long", "name": "PAY_0", "required":
+  true}, {"type": "long", "name": "PAY_2", "required": true}, {"type": "long", "name":
+  "PAY_3", "required": true}, {"type": "long", "name": "PAY_4", "required": true},
+  {"type": "long", "name": "PAY_5", "required": true}, {"type": "long", "name": "PAY_6",
+  "required": true}, {"type": "long", "name": "BILL_AMT1", "required": true}, {"type":
+  "long", "name": "BILL_AMT2", "required": true}, {"type": "long", "name": "BILL_AMT3",
+  "required": true}, {"type": "long", "name": "BILL_AMT4", "required": true}, {"type":
+  "long", "name": "BILL_AMT5", "required": true}, {"type": "long", "name": "BILL_AMT6",
+  "required": true}, {"type": "long", "name": "PAY_AMT1", "required": true}, {"type":
+  "long", "name": "PAY_AMT2", "required": true}, {"type": "long", "name": "PAY_AMT3",
+  "required": true}, {"type": "long", "name": "PAY_AMT4", "required": true}, {"type":
+  "long", "name": "PAY_AMT5", "required": true}, {"type": "long", "name": "PAY_AMT6",
+  "required": true}]}'
+source: '{"tags": {"mlflow.user": "Controladoria 03", "mlflow.source.name": "c:\\Users\\Controladoria
+  03\\anaconda3\\Lib\\site-packages\\ipykernel_launcher.py", "mlflow.source.type":
+  "LOCAL"}}'
+source_type: code

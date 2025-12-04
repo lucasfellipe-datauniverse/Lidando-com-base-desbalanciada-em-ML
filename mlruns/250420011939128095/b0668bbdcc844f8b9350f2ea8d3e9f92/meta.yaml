@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/250420011939128095/b0668bbdcc844f8b9350f2ea8d3e9f92/artifacts
+end_time: 1762539029054
+entry_point_name: ''
+experiment_id: '250420011939128095'
+lifecycle_stage: active
+run_id: b0668bbdcc844f8b9350f2ea8d3e9f92
+run_name: likeable-boar-761
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762537212299
+status: 3
+tags: []
+user_id: Controladoria 03

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/250420011939128095/05a3647d75e940898660899849bc66c8/artifacts
+end_time: 1762090863168
+entry_point_name: ''
+experiment_id: '250420011939128095'
+lifecycle_stage: active
+run_id: 05a3647d75e940898660899849bc66c8
+run_name: stylish-sheep-407
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762090846055
+status: 3
+tags: []
+user_id: Controladoria 03

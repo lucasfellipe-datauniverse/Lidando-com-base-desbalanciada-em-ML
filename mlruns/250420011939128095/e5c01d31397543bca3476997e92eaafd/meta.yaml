@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/250420011939128095/e5c01d31397543bca3476997e92eaafd/artifacts
+end_time: 1762531534340
+entry_point_name: ''
+experiment_id: '250420011939128095'
+lifecycle_stage: active
+run_id: e5c01d31397543bca3476997e92eaafd
+run_name: delightful-dog-660
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762530094152
+status: 3
+tags: []
+user_id: Controladoria 03

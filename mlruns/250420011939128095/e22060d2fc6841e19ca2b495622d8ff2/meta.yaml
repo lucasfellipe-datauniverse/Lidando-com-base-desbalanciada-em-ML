@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/250420011939128095/e22060d2fc6841e19ca2b495622d8ff2/artifacts
+end_time: 1762093809692
+entry_point_name: ''
+experiment_id: '250420011939128095'
+lifecycle_stage: active
+run_id: e22060d2fc6841e19ca2b495622d8ff2
+run_name: fortunate-moose-244
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762091001704
+status: 3
+tags: []
+user_id: Controladoria 03

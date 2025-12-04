@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/357876945664511357/49850541e97f4b0da8069ed32cb807d1/artifacts
+deleted_time: 1762090542672
+end_time: 1762081962531
+entry_point_name: ''
+experiment_id: '357876945664511357'
+lifecycle_stage: deleted
+run_id: 49850541e97f4b0da8069ed32cb807d1
+run_name: chill-newt-186
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762079543555
+status: 4
+tags: []
+user_id: Controladoria 03

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/250420011939128095/82754cdebb9647da868ca4d75e9f55b6/artifacts
+end_time: 1762539032870
+entry_point_name: ''
+experiment_id: '250420011939128095'
+lifecycle_stage: active
+run_id: 82754cdebb9647da868ca4d75e9f55b6
+run_name: bedecked-lynx-699
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762537212299
+status: 3
+tags: []
+user_id: Controladoria 03

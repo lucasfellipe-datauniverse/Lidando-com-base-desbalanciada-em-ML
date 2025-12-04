@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/250420011939128095/d89dda3d02ab4dadbfaef9791f9bd12e/artifacts
+end_time: 1762531534340
+entry_point_name: ''
+experiment_id: '250420011939128095'
+lifecycle_stage: active
+run_id: d89dda3d02ab4dadbfaef9791f9bd12e
+run_name: wistful-doe-390
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762530094152
+status: 3
+tags: []
+user_id: Controladoria 03

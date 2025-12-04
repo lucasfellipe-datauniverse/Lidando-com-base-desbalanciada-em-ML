@@ -1,0 +1,18 @@
+  
+  Esse projeto foi desenvolvido a fim de explorar tecnicas de Balanceamento de dados 
+para treinameto de modelos de Machine Learning.
+  Foram exploradas desde tecnicas basicas ate avancadas como KNN-smote.
+
+  Para isso foi utilizada uma base com dados de credito a fim de classificar inadimplentes/adimplentes
+
+  As tecnicas foram aplicadas dentro do cross validation nos folds de treino seguindo boas praticas  
+para nao superestimar as metricas de qualidade de ajuste
+
+  Alem disso foi realizada analises exploratoria ates de tudo para uma compreensao mais profunda dos dados
+entendendo as estatisticas e relaces.
+
+  Tambem foi realizado uma analise de cluster a fim de encontrar um numero de clusters sensato para 
+a ser utilizado na tecnica KNN-smote.
+
+  Tecnicas de engenharia de machine leaning tambem foram aplicadas usando ferramentas como MLflow.
+  

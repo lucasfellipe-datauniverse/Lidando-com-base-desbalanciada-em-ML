@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/250420011939128095/7e563f6ce8c74ca8b6cc7c812e99aa6d/artifacts
+end_time: 1762531534340
+entry_point_name: ''
+experiment_id: '250420011939128095'
+lifecycle_stage: active
+run_id: 7e563f6ce8c74ca8b6cc7c812e99aa6d
+run_name: victorious-crab-402
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762530094152
+status: 3
+tags: []
+user_id: Controladoria 03

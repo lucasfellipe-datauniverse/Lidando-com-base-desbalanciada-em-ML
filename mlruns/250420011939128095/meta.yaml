@@ -1,0 +1,6 @@
+artifact_location: mlflow-artifacts:/250420011939128095
+creation_time: 1762090718679
+experiment_id: '250420011939128095'
+last_update_time: 1762090718679
+lifecycle_stage: active
+name: balanceamento_ml_credit_score

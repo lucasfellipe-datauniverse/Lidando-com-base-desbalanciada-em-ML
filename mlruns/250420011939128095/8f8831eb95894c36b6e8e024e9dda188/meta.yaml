@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/250420011939128095/8f8831eb95894c36b6e8e024e9dda188/artifacts
+end_time: 1762539029054
+entry_point_name: ''
+experiment_id: '250420011939128095'
+lifecycle_stage: active
+run_id: 8f8831eb95894c36b6e8e024e9dda188
+run_name: omniscient-smelt-533
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762537212299
+status: 3
+tags: []
+user_id: Controladoria 03

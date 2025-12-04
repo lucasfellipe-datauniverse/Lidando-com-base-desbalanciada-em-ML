@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/357876945664511357/4a6d2391bcac4f41a3c4fce0b48e8d73/artifacts
+deleted_time: 1762256242674
+end_time: 1762086191008
+entry_point_name: ''
+experiment_id: '357876945664511357'
+lifecycle_stage: deleted
+run_id: 4a6d2391bcac4f41a3c4fce0b48e8d73
+run_name: dapper-kit-512
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762083917394
+status: 3
+tags: []
+user_id: Controladoria 03

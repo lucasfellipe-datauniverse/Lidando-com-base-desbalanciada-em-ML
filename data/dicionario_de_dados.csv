@@ -1,0 +1,26 @@
+Coluna;Descrição;Tipo de dado;Conteudo
+ID;Identificador único do cliente;Inteiro;Ex.: 1, 2, 3 …
+LIMIT_BAL;Limite de crédito disponível;Numérico;Valores em unidades monetárias, ex.: 50000, 100000
+SEX;Sexo do cliente;Categórico;1 = Masculino, 2 = Feminino
+EDUCATION;Nível educacional;Categórico;1 = Graduação, 2 = Pós-graduação, 3 = Ensino médio, 4 = Outros
+MARRIAGE;Estado civil;Categórico;1 = Casado, 2 = Solteiro, 3 = Outros
+AGE;Idade do cliente;Inteiro;Ex.: 21, 35, 50
+PAY_0;Histórico de pagamento do mês atual;Numérico;-1 = pago em dia, 1 = atraso de 1 mês, 2 = atraso de 2 meses, …
+PAY_2;Histórico de pagamento do mês anterior;Numérico;Igual a PAY_0
+PAY_3;Histórico de pagamento de dois meses atrás;Numérico;Igual a PAY_0
+PAY_4;Histórico de pagamento de três meses atrás;Numérico;Igual a PAY_0
+PAY_5;Histórico de pagamento de quatro meses atrás;Numérico;Igual a PAY_0
+PAY_6;Histórico de pagamento de cinco meses atrás;Numérico;Igual a PAY_0
+BILL_AMT1;Fatura do mês atual;Numérico;Valor da fatura em unidades monetárias
+BILL_AMT2;Fatura do mês anterior;Numérico;Igual a BILL_AMT1
+BILL_AMT3;Fatura de dois meses atrás;Numérico;Igual a BILL_AMT1
+BILL_AMT4;Fatura de três meses atrás;Numérico;Igual a BILL_AMT1
+BILL_AMT5;Fatura de quatro meses atrás;Numérico;Igual a BILL_AMT1
+BILL_AMT6;Fatura de cinco meses atrás;Numérico;Igual a BILL_AMT1
+PAY_AMT1;Valor pago na fatura do mês atual;Numérico;Valor pago em unidades monetárias
+PAY_AMT2;Valor pago na fatura do mês anterior;Numérico;Igual a PAY_AMT1
+PAY_AMT3;Valor pago de dois meses atrás;Numérico;Igual a PAY_AMT1
+PAY_AMT4;Valor pago de três meses atrás;Numérico;Igual a PAY_AMT1
+PAY_AMT5;Valor pago de quatro meses atrás;Numérico;Igual a PAY_AMT1
+PAY_AMT6;Valor pago de cinco meses atrás;Numérico;Igual a PAY_AMT1
+default payment next month;Indica se o cliente deu calote no próximo mês;Binário;0 = Adimplente, 1 = Inadimplente

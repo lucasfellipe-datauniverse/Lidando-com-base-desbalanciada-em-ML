@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/250420011939128095/abca0e01b9c441e5b6e6e95b79b73073/artifacts
+end_time: 1762539029054
+entry_point_name: ''
+experiment_id: '250420011939128095'
+lifecycle_stage: active
+run_id: abca0e01b9c441e5b6e6e95b79b73073
+run_name: grandiose-hound-348
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762537212299
+status: 3
+tags: []
+user_id: Controladoria 03

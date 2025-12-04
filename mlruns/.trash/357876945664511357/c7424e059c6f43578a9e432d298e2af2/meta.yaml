@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/357876945664511357/c7424e059c6f43578a9e432d298e2af2/artifacts
+deleted_time: 1762256242674
+end_time: 1762086191008
+entry_point_name: ''
+experiment_id: '357876945664511357'
+lifecycle_stage: deleted
+run_id: c7424e059c6f43578a9e432d298e2af2
+run_name: worried-snail-71
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762083917394
+status: 3
+tags: []
+user_id: Controladoria 03

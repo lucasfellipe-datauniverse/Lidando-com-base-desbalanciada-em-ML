@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/250420011939128095/f47919b1c2ac4066b4ffaee86bd2312e/artifacts
+end_time: 1762531534340
+entry_point_name: ''
+experiment_id: '250420011939128095'
+lifecycle_stage: active
+run_id: f47919b1c2ac4066b4ffaee86bd2312e
+run_name: enthused-stoat-490
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762530094152
+status: 3
+tags: []
+user_id: Controladoria 03

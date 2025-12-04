@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/357876945664511357/dc3c315d561441c080e6770a77e5db50/artifacts
+deleted_time: 1762090565617
+end_time: 1762081841002
+entry_point_name: ''
+experiment_id: '357876945664511357'
+lifecycle_stage: deleted
+run_id: dc3c315d561441c080e6770a77e5db50
+run_name: adorable-shad-439
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762079543555
+status: 3
+tags: []
+user_id: Controladoria 03

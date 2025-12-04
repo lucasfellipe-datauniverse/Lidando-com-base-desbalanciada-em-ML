@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/250420011939128095/f9cb731694fe4b098d573b47373aa1e3/artifacts
+end_time: 1762093809692
+entry_point_name: ''
+experiment_id: '250420011939128095'
+lifecycle_stage: active
+run_id: f9cb731694fe4b098d573b47373aa1e3
+run_name: dashing-cat-270
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762091001704
+status: 3
+tags: []
+user_id: Controladoria 03

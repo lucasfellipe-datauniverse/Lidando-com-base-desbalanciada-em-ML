@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/357876945664511357/d629a723767f4f7e979bc9b9f65983f6/artifacts
+deleted_time: 1762090542674
+end_time: 1761234537542
+entry_point_name: ''
+experiment_id: '357876945664511357'
+lifecycle_stage: deleted
+run_id: d629a723767f4f7e979bc9b9f65983f6
+run_name: persistent-shoat-254
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761234518860
+status: 3
+tags: []
+user_id: Controladoria 03
